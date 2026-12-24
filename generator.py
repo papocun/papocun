@@ -232,7 +232,7 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
         ("REPOS", "12", "Public Repos", p["accent"], 45.0, 5),
         ("CONTRIB", "712", "Past Year", p["secondary"], 15.0, 4),
         ("ROLES", "02", "Internships", p["tertiary"], -20.0, 6),
-        ("STACK", "13", "Core Skills", p["highlight"], 70.0, 6),
+        ("STACK", "24", "Core Skills", p["highlight"], 70.0, 6),
     ]
     kpi_parts = []
     for idx, (lbl, val, sub, col, ang, segs) in enumerate(kpis):
@@ -428,13 +428,15 @@ def build_section(code: str, title: str, right: str, p: dict[str, str], mode: st
 def build_skills(p: dict[str, str], mode: str) -> str:
     w, h = 846, 208
     racks = [
-        ("BUS A", "DATA ENGINEERING", p["accent"], ["Python", "SQL", "PySpark", "AWS", "Snowflake", "Airflow", "Data Engineering", "Distributed Computing"]),
-        ("BUS B", "AI + PLATFORM", p["secondary"], ["AI Engineering", "LLM", "RAG", "Linux", "Docker"]),
+        ("BUS A", "DATA ENGINEERING", p["accent"], ["Python", "SQL", "PySpark", "Kafka", "Airflow", "dbt", "Snowflake"]),
+        ("BUS B", "AI ENGINEERING", p["secondary"], ["LLMs", "RAG", "LangChain", "LangGraph", "Embeddings", "Vector Search", "Prompt Engineering"]),
+        ("BUS C", "DATAOPS", p["tertiary"], ["Data Quality", "Data Validation", "Pipeline Monitoring", "CI/CD", "pytest", "GitHub Actions"]),
+        ("BUS D", "CLOUD & INFRASTRUCTURE", p["highlight"], ["AWS", "Docker", "Linux", "FastAPI"]),
     ]
     out = []
     y = 34
     for bus, title, col, items in racks:
-        out.append(f'<text x="34" y="{y}" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="{p["sub"]}">{bus} // {title}</text>')
+        out.append(f'<text x="34" y="{y}" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="{p["sub"]}">{bus} // {escape(title)}</text>')
         x, cy = 34, y + 10
         for item in items:
             cw = int(len(item) * 7.0) + 34
@@ -501,15 +503,14 @@ def main() -> None:
     buttons = [
         ("portfolio", "CH.1", "datafolio.me", "accent", True),
         ("linkedin", "CH.2", "LinkedIn", "secondary", False),
-        ("resume", "CH.3", "Resume", "tertiary", False),
-        ("x", "CH.4", "X @21dvy_t", "highlight", False),
+        ("x", "CH.3", "X @21dvy_t", "tertiary", False),
     ]
     cards = [
         ("polarops", "PolarOps", "01", "CONTROL TOWER", "Cold-chain shipment monitoring with a",
          "LangGraph assistant that cites evidence.", "Python · FastAPI · LangGraph", "RAG", -35.0),
         ("selfheal", "Self-Healing ETL", "02", "PIPELINE", "Batched review sentiment on a local LLM,",
          "with checkpoints, retries, quarantine.", "Python · Airflow · Ollama", "ETL", 38.0),
-        ("music", "Music Analytics", "03", "STREAMING", "Kafka events to a MinIO lake, loaded into",
+        ("music", "Real-Time Analytics", "03", "STREAMING", "Kafka events to a MinIO lake, loaded into",
          "Snowflake with tested dbt models.", "Kafka · Airflow · Snowflake · dbt", "STREAM", 16.0),
         ("inventory", "Inventory Engine", "04", "OPERATIONS", "ABC analysis, safety stock, reorder",
          "point and EOQ for replenishment.", "Python · MySQL · Streamlit", "OR", -58.0),
