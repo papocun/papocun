@@ -1,60 +1,10 @@
-<!-- Generated with GitSkins Repo Skins (https://gitskins.blessc.com) · Theme: blueprint-cad -->
+<p><a href="https://datafolio.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Divyanshu Tiwari, Data Engineer" width="100%"></picture></a></p>
 
-<p>
-  <a href="https://gitskins.blessc.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-hero-dark.svg">
-      <img src="./assets/repo-hero-light.svg" alt="Furina-he/gitskins — Architectural Blueprint CAD" width="100%">
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://datafolio.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" alt="Portfolio" height="30"></picture></a> <a href="https://www.linkedin.com/in/divyansh21/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" alt="LinkedIn" height="30"></picture></a> <a href="https://drive.google.com/file/d/1DmLd795LmpK34RXO1IUm_OWVecyyeI52/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-dark.svg"><img src="./assets/btn-resume-light.svg" alt="Resume" height="30"></picture></a> <a href="https://x.com/21dvy_t"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg"><img src="./assets/btn-x-light.svg" alt="X" height="30"></picture></a></p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-install-dark.svg">
-    <img src="./assets/repo-install-light.svg" alt="Quick Install: node cli/gitskins.mjs init --mode repo --theme blueprint-cad" width="100%">
-  </picture>
-</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-skills-dark.svg"><img src="./assets/sec-skills-light.svg" alt="Skills section" width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" alt="Python, SQL, PySpark, AWS, Snowflake, Airflow, Data Engineering, Distributed Computing, AI Engineering, LLM, RAG, Linux, Docker" width="100%"></picture></p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-sec-feat-dark.svg">
-    <img src="./assets/repo-sec-feat-light.svg" alt="Key Capabilities" width="100%">
-  </picture>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-feat-01-dark.svg"><img src="./assets/repo-feat-01-light.svg" alt="11 Curated Aesthetic Systems" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-feat-02-dark.svg"><img src="./assets/repo-feat-02-light.svg" alt="Strict Static SVG Output" width="49%"></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-feat-03-dark.svg"><img src="./assets/repo-feat-03-light.svg" alt="4-Column 846px Grid Engine" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-feat-04-dark.svg"><img src="./assets/repo-feat-04-light.svg" alt="Native SKILL.md & CLI" width="49%"></picture>
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-sec-arch-dark.svg">
-    <img src="./assets/repo-sec-arch-light.svg" alt="System Architecture" width="100%">
-  </picture>
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-arch-dark.svg">
-    <img src="./assets/repo-arch-light.svg" alt="Architecture Flow" width="100%">
-  </picture>
-</p>
-
-## Quick Start
-
-```bash
-node cli/gitskins.mjs init --mode repo --theme blueprint-cad
-```
-
-<p align="right">
-  <a href="https://gitskins.blessc.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gitskins-badge-dark.svg">
-      <img src="./assets/gitskins-badge-light.svg" alt="Styled with GitSkins" height="32">
-    </picture>
-  </a>
-</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg"><img src="./assets/sec-work-light.svg" alt="Selected projects" width="100%"></picture></p>
+<p><a href="https://github.com/papocun/PolarOps"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-polarops-dark.svg"><img src="./assets/card-polarops-light.svg" alt="PolarOps" width="49%"></picture></a>&nbsp;<a href="https://github.com/papocun/Self_healing_data_pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-selfheal-dark.svg"><img src="./assets/card-selfheal-light.svg" alt="Self-Healing ETL" width="49%"></picture></a></p>
+<p><a href="https://github.com/papocun/Realtime_analytics_pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-music-dark.svg"><img src="./assets/card-music-light.svg" alt="Music Analytics" width="49%"></picture></a>&nbsp;<a href="https://github.com/papocun/Inventory-supply-chain-optimization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-inventory-dark.svg"><img src="./assets/card-inventory-light.svg" alt="Inventory Engine" width="49%"></picture></a></p>
