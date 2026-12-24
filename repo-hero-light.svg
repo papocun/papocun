@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="248" viewBox="0 0 846 248" role="img" aria-label="DIVYANSHU TIWARI">
+  <title>Divyanshu Tiwari — Engineering portfolio</title>
+  <defs>
+    <pattern id="gmin-rh-blueprint-cad-light" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#C6D8ED" stroke-opacity="0.55" stroke-width="0.6" />
+    </pattern>
+    <pattern id="gmaj-rh-blueprint-cad-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-rh-blueprint-cad-light)" />
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#C6D8ED" stroke-width="0.9" />
+    </pattern>
+  </defs>
+  <style>
+    @keyframes spin_rh-blueprint-cad-light { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .ring-rh-blueprint-cad-light { transform-origin: 716px 112px; animation: spin_rh-blueprint-cad-light 18s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .ring-rh-blueprint-cad-light { animation: none !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="845" height="247" fill="#F4F7FB" />
+  <rect x="0.5" y="0.5" width="845" height="247" fill="url(#gmaj-rh-blueprint-cad-light)" />
+  <rect x="0.5" y="0.5" width="845" height="247" fill="none" stroke="#0E2A4D" stroke-width="1.3" />
+  <rect x="8.5" y="8.5" width="829" height="231" fill="none" stroke="#0E2A4D" stroke-opacity="0.45" stroke-width="0.9" />
+  <g stroke="#0E2A4D" stroke-width="0.9" fill="none"><circle cx="16" cy="16" r="3.5" /><line x1="10" y1="16" x2="22" y2="16" /><line x1="16" y1="10" x2="16" y2="22" /></g><g stroke="#0E2A4D" stroke-width="0.9" fill="none"><circle cx="830" cy="16" r="3.5" /><line x1="824" y1="16" x2="836" y2="16" /><line x1="830" y1="10" x2="830" y2="22" /></g><g stroke="#0E2A4D" stroke-width="0.9" fill="none"><circle cx="16" cy="232" r="3.5" /><line x1="10" y1="232" x2="22" y2="232" /><line x1="16" y1="226" x2="16" y2="238" /></g><g stroke="#0E2A4D" stroke-width="0.9" fill="none"><circle cx="830" cy="232" r="3.5" /><line x1="824" y1="232" x2="836" y2="232" /><line x1="830" y1="226" x2="830" y2="238" /></g>
+  <line x1="8.5" y1="34.5" x2="837.5" y2="34.5" stroke="#0E2A4D" stroke-opacity="0.6" stroke-width="0.9" />
+  <text x="28" y="24.5" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#567499">PROFILE SPEC // DIVYANSHU TIWARI</text>
+  <text x="818" y="24.5" text-anchor="end" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="9.5" font-weight="700" fill="#0C2340">ENGINEERING PORTFOLIO</text>
+
+  <text x="30" y="60" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#1D5BB8">ASSEMBLY 01 // DATA &amp; AI SYSTEMS</text>
+  <text x="32" y="106" font-family="&quot;Inter Tight&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="34" font-weight="800" fill="#1D5BB8" fill-opacity="0.26">DIVYANSHU TIWARI</text>
+  <text x="30" y="104" font-family="&quot;Inter Tight&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="34" font-weight="800" fill="#0C2340">DIVYANSHU TIWARI</text>
+  <text x="30" y="130" font-family="&quot;Inter Tight&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2C4C74">Building reliable data pipelines, analytical platforms and AI systems.</text>
+  <text x="30" y="149" font-family="&quot;Inter Tight&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2C4C74">Focused on correctness, resilience and performance.</text>
+
+  
+  <circle cx="716" cy="112" r="52" fill="none" stroke="#C6D8ED" stroke-dasharray="3 3" stroke-width="1" />
+  <g class="ring-rh-blueprint-cad-light">
+    <path d="M 716 60 A 52 52 0 0 1 763 90" fill="none" stroke="#1D5BB8" stroke-width="2.2" />
+    <circle cx="763" cy="90" r="3" fill="#1D5BB8" />
+  </g>
+  <polygon points="716,84 742,99 742,127 716,142 690,127 690,99" fill="#EDF3FA" fill-opacity="0.72" stroke="#1D5BB8" stroke-width="1.3" />
+  <line x1="716" y1="84" x2="716" y2="113" stroke="#1D5BB8" stroke-width="1.1" />
+  <line x1="742" y1="99" x2="716" y2="113" stroke="#1D5BB8" stroke-width="1.1" />
+  <line x1="690" y1="99" x2="716" y2="113" stroke="#1D5BB8" stroke-width="1.1" />
+  <line x1="716" y1="113" x2="716" y2="142" stroke="#0E2A4D" stroke-dasharray="2 2" stroke-width="1" />
+
+  
+  <line x1="8.5" y1="184.5" x2="837.5" y2="184.5" stroke="#0E2A4D" stroke-width="1.1" />
+  <line x1="216.5" y1="184.5" x2="216.5" y2="239.5" stroke="#0E2A4D" stroke-opacity="0.6" stroke-width="0.9" />
+  <line x1="423.5" y1="184.5" x2="423.5" y2="239.5" stroke="#0E2A4D" stroke-opacity="0.6" stroke-width="0.9" />
+  <line x1="630.5" y1="184.5" x2="630.5" y2="239.5" stroke="#0E2A4D" stroke-opacity="0.6" stroke-width="0.9" />
+  <text x="26" y="203" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="8.5" fill="#567499">PRIMARY LANGUAGE</text>
+  <text x="26" y="224" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="13.5" font-weight="700" fill="#0C2340">Python</text>
+  <text x="234" y="203" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="8.5" fill="#567499">EXPERIENCE</text>
+  <text x="234" y="224" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="13.5" font-weight="700" fill="#1D5BB8">7 months</text>
+  <text x="441" y="203" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="8.5" fill="#567499">FOCUS</text>
+  <text x="441" y="224" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="13.5" font-weight="700" fill="#0F766E">Data + AI</text>
+  <text x="648" y="203" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="8.5" fill="#567499">CORE STACK</text>
+  <text x="648" y="224" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="11.5" font-weight="700" fill="#0C2340">Python · SQL · AWS</text>
+</svg>

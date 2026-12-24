@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="36" viewBox="0 0 846 36" role="img" aria-label="SEC. A-A / SELECTED ENGINEERING WORK / 04 MODULES">
+  <rect x="0.5" y="0.5" width="845" height="35" fill="#0A1E38" stroke="#1B4272" stroke-width="1" />
+  <polygon points="15,7 84,7 84,24 79,29 10,29 10,12" fill="#38BDF8" />
+  <text x="47" y="21.5" text-anchor="middle" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="9.5" font-weight="700" fill="#07162A">SEC. A-A</text>
+  <text x="96" y="22" font-family="&quot;Inter Tight&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.4" fill="#ECF5FF">SELECTED ENGINEERING WORK</text>
+  <text x="832" y="22" text-anchor="end" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace" font-size="9.5" fill="#72A2D4">04 MODULES</text>
+</svg>
