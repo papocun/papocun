@@ -8,6 +8,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 import xml.etree.ElementTree as ET
 
+from outline_text import outline, text_width
+
 OUT_DIR = Path(__file__).resolve().parent / "assets"
 FONT_MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace"
 FONT_SANS = "'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -378,7 +380,7 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
 
 def build_button(channel: str, text: str, col_key: str, primary: bool, p: dict[str, str], mode: str) -> str:
     full = f"[{channel}] {text}"
-    w = max(136, int(len(full) * 6.8) + 34)
+    w = max(136, int(text_width(full, 11, 700)) + 40)
     h = 30
     led_col = p[col_key]
     if primary:
@@ -401,7 +403,7 @@ def build_button(channel: str, text: str, col_key: str, primary: bool, p: dict[s
   <circle cx="14" cy="14" r="4.5" fill="{led_bezel}" stroke="{p["border"]}" stroke-opacity="0.45" stroke-width="0.7"/>
   <circle cx="14" cy="14" r="2.8" fill="{led_col}"/>
   <circle cx="13.2" cy="13.2" r="0.8" fill="#FFFFFF" fill-opacity="0.75"/>
-  <text x="25" y="17.5" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{text_fill}"><tspan fill="{ch_fill}">[{escape(channel)}]</tspan> {escape(text)}</text>
+  <text x="25" y="17.5" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{text_fill}"><tspan fill="{ch_fill}">[{escape(channel)}]</tspan> {escape(text)}</text>
 </svg>"""
 
 
@@ -439,12 +441,12 @@ def build_skills(p: dict[str, str], mode: str) -> str:
         out.append(f'<text x="34" y="{y}" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="{p["sub"]}">{bus} // {escape(title)}</text>')
         x, cy = 34, y + 10
         for item in items:
-            cw = int(len(item) * 7.0) + 34
+            cw = int(text_width(item, 12, 700)) + 34
             if x + cw > w - 34:
                 x, cy = 34, cy + 32
             out.append(f'<rect x="{x}" y="{cy}" width="{cw}" height="26" rx="4" fill="{p["bg"]}" stroke="{p["borderSoft"]}" stroke-width="1"/>'
                        f'<circle cx="{x + 12}" cy="{cy + 13}" r="3" fill="{col}"/>'
-                       f'<text x="{x + 22}" y="{cy + 17}" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{p["ink"]}">{escape(item)}</text>')
+                       f'<text x="{x + 22}" y="{cy + 17}" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{p["ink"]}">{escape(item)}</text>')
             x += cw + 8
         y = cy + 58
     h = y - 58 + 26 + 28
@@ -528,6 +530,7 @@ def main() -> None:
         for idx, (cid, name, mod_no, tag, d1, d2, stk, dlbl, dang) in enumerate(cards):
             files[f"card-{cid}-{mode}.svg"] = build_card(idx, name, mod_no, tag, d1, d2, stk, dlbl, dang, pal, mode)
         for fname, svg in files.items():
+            svg = outline(svg)
             ET.fromstring(svg)
             (OUT_DIR / fname).write_text(svg, encoding="utf-8")
             count += 1
