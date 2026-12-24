@@ -233,24 +233,22 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
     kpis = [
         ("REPOS", "12", "Public Repos", p["accent"], 45.0, 5),
         ("CONTRIB", "712", "Past Year", p["secondary"], 15.0, 4),
-        ("ROLES", "02", "Internships", p["tertiary"], -20.0, 6),
-        ("STACK", "24", "Core Skills", p["highlight"], 70.0, 6),
     ]
     kpi_parts = []
     for idx, (lbl, val, sub, col, ang, segs) in enumerate(kpis):
-        kx = 30 + idx * 121
+        kx = 30 + idx * 242
         ky = 188
         bars = "".join(
-            f'<rect x="{kx + 10 + b * 13.8:.1f}" y="{ky + 60}" width="10" height="3.2" rx="1" '
+            f'<rect x="{kx + 10 + b * 31.1:.1f}" y="{ky + 60}" width="27" height="3.2" rx="1" '
             f'fill="{col if b < segs else p["patternBg"]}"/>'
             for b in range(7)
         )
         kpi_parts.append(
             f'<g>'
-            f'<rect x="{kx}" y="{ky}" width="113" height="86" rx="5" fill="{p["surface"]}" stroke="{p["borderSoft"]}" stroke-width="1"/>'
-            f'<rect x="{kx + 8}" y="{ky + 6}" width="97" height="2.6" rx="1.3" fill="{col}"/>'
+            f'<rect x="{kx}" y="{ky}" width="234" height="86" rx="5" fill="{p["surface"]}" stroke="{p["borderSoft"]}" stroke-width="1"/>'
+            f'<rect x="{kx + 8}" y="{ky + 6}" width="218" height="2.6" rx="1.3" fill="{col}"/>'
             f'<text x="{kx + 10}" y="{ky + 23}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="{p["sub"]}">{lbl}</text>'
-            f'{mini_dial(kx + 94, ky + 21, 7.2, col, ang, p)}'
+            f'{mini_dial(kx + 215, ky + 21, 7.2, col, ang, p)}'
             f'<text x="{kx + 10}" y="{ky + 52}" font-family="{FONT_MONO}" font-size="22" font-weight="800" fill="{p["ink"]}">{val}</text>'
             f"{bars}"
             f'<text x="{kx + 10}" y="{ky + 77}" font-family="{FONT_SANS}" font-size="9.5" fill="{p["sub"]}">{escape(sub)}</text>'
