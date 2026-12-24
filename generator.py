@@ -291,8 +291,8 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
         for kx, ky, col, ang, lbl, dark_ptr in knobs_spec
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Divyanshu Tiwari — Data Engineer">
-  <title>Divyanshu Tiwari — Data Engineer</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Divyanshu Tiwari — Data &amp; AI Engineer">
+  <title>Divyanshu Tiwari — Data &amp; AI Engineer</title>
   <defs>
     <clipPath id="osc-clip-{uid}">
       <rect x="{osc_x + 5}" y="{osc_y + 18}" width="{osc_w - 10}" height="{osc_h - 34}" rx="2"/>
@@ -334,18 +334,18 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
   <text x="44" y="57" font-family="{FONT_MONO}" font-size="8.8" font-weight="700" letter-spacing="0.9" fill="{p["sub"]}">FIELD WORKSTATION // DATA + AI ENGINEERING</text>
 
   <text x="30" y="97" font-family="{FONT_SANS}" font-size="33" font-weight="800" letter-spacing="-0.8" fill="{p["ink"]}">Divyanshu Tiwari</text>
-  <rect x="366" y="72" width="140" height="26" rx="4" fill="{p["patternBg"]}" stroke="{p["borderSoft"]}" stroke-width="1"/>
-  <circle cx="379" cy="85" r="2.8" fill="{p["accent"]}"/>
-  <text x="390" y="89" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.4" fill="{p["ink"]}">Data Engineer</text>
+  <rect x="344" y="72" width="162" height="26" rx="4" fill="{p["patternBg"]}" stroke="{p["borderSoft"]}" stroke-width="1"/>
+  <circle cx="358" cy="85" r="2.8" fill="{p["accent"]}"/>
+  <text x="369" y="89" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.4" fill="{p["ink"]}">Data &amp; AI Engineer</text>
 
-  <text x="30" y="119" font-family="{FONT_SANS}" font-size="12.5" fill="{p["sub"]}">Data pipelines on AWS &amp; Snowflake, plus LLM and RAG systems.</text>
+  <text x="30" y="119" font-family="{FONT_SANS}" font-size="12.5" fill="{p["sub"]}">Building reliable data and intelligent AI systems.</text>
 
   <!-- Recessed OLED Status Readout Strip -->
   <rect x="30" y="132" width="476" height="44" rx="5" fill="{oled_bg}" stroke="{p["border"]}" stroke-width="1.2"/>
   <rect x="32.5" y="134.5" width="471" height="39" rx="3.5" fill="none" stroke="#262A34" stroke-width="0.8"/>
   <circle cx="44" cy="147" r="2.8" fill="{oled_green}" class="led-live-{uid}"/>
   <text x="53" y="150" font-family="{FONT_MONO}" font-size="8.4" font-weight="700" letter-spacing="0.6" fill="{oled_green}">SIGNAL: ONLINE <tspan fill="#9CA3AF" font-weight="500">· DATAFOLIO.ME</tspan></text>
-  <text x="41" y="167" font-family="{FONT_MONO}" font-size="9.4" font-weight="600" letter-spacing="0.3" fill="#F3F2EE">BUS &gt; PYTHON · SQL · PYSPARK · AWS · SNOWFLAKE</text>
+  <text x="41" y="167" font-family="{FONT_MONO}" font-size="9.4" font-weight="600" letter-spacing="0.3" fill="#F3F2EE">BUS &gt; DATA PIPELINES · AI SYSTEMS · RELIABILITY</text>
   <text x="494" y="144" text-anchor="end" font-family="{FONT_MONO}" font-size="7.2" font-weight="700" fill="{oled_blue}">VU -0.4dB</text>
   {vu_bars}
 
@@ -483,9 +483,9 @@ def build_card(
   <line x1="22" y1="48.5" x2="{w - 22}" y2="48.5" stroke="{p["borderSoft"]}" stroke-width="0.9"/>
 
   <!-- Left Content: Module Name & Description -->
-  <text x="26" y="83" font-family="{FONT_SANS}" font-size="25" font-weight="800" letter-spacing="-0.5" fill="{p["ink"]}">{escape(name)}</text>
-  <text x="26" y="108" font-family="{FONT_SANS}" font-size="12" fill="{p["sub"]}">{escape(d1)}</text>
-  <text x="26" y="127" font-family="{FONT_SANS}" font-size="12" fill="{p["sub"]}">{escape(d2)}</text>
+  <text x="26" y="83" font-family="{FONT_SANS}" font-size="{22 if len(name) > 20 else 25}" font-weight="800" letter-spacing="-0.5" fill="{p["ink"]}">{escape(name)}</text>
+  <text x="26" y="{103 if chr(10) in d2 else 108}" font-family="{FONT_SANS}" font-size="12" fill="{p["sub"]}">{escape(d1)}</text>
+  {"".join(f'<text x="26" y="{(121 if chr(10) in d2 else 127) + i * 18}" font-family="{FONT_SANS}" font-size="12" fill="{p["sub"]}">{escape(t)}</text>' for i, t in enumerate(d2.split(chr(10))))}
 
   <!-- Right Mini Rotary Knob Dial Bay -->
   <rect x="314" y="58" width="79" height="84" rx="5" fill="{p["bg"]}" stroke="{p["borderSoft"]}" stroke-width="0.9"/>
@@ -508,8 +508,8 @@ def main() -> None:
     cards = [
         ("polarops", "PolarOps", "01", "CONTROL TOWER", "Cold-chain shipment monitoring with a",
          "LangGraph assistant that cites evidence.", "Python · FastAPI · LangGraph", "RAG", -35.0),
-        ("selfheal", "Self-Healing ETL", "02", "PIPELINE", "Batched review sentiment on a local LLM,",
-         "with checkpoints, retries, quarantine.", "Python · Airflow · Ollama", "ETL", 38.0),
+        ("selfheal", "Fault-Tolerant Pipeline", "02", "PIPELINE", "A resilient data processing pipeline designed",
+         "to handle failures, recover automatically\nand maintain data integrity.", "Python · Airflow · Ollama", "ETL", 38.0),
         ("music", "Real-Time Analytics", "03", "STREAMING", "Kafka events to a MinIO lake, loaded into",
          "Snowflake with tested dbt models.", "Kafka · Airflow · Snowflake · dbt", "STREAM", 16.0),
         ("inventory", "Inventory Engine", "04", "OPERATIONS", "ABC analysis, safety stock, reorder",
